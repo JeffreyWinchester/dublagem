@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#15121f">
+  <meta name="description" content="Conheça o universo da dublagem, da interpretação e do teatro. Um guia para começar sua jornada artística.">
+  <title>Dubbing Company | Sua voz em cena</title>
+  <style>
+    :root {
+      --bg: #100e18;
+      --surface: #1b1726;
+      --surface2: #241e32;
+      --text: #f7f2ff;
+      --muted: #b9b0c9;
+      --purple: #a78bfa;
+      --pink: #fb7185;
+      --gold: #fbbf24;
+      --line: rgba(255, 255, 255, 0.12);
+      --radius: 22px;
+      --max-w: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 15% 10%, #1f1730 0%, var(--bg) 50%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ================= TELA DE LOGIN ================= */
+    .login-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(167, 139, 250, 0.16), transparent 40%),
+        radial-gradient(circle at 20% 80%, rgba(251, 113, 133, 0.14), transparent 40%),
+        var(--bg);
+    }
+
+    .login-wrapper {
+      width: 100%;
+      max-width: 980px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      background: linear-gradient(145deg, var(--surface2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55);
+    }
+
+    .login-showcase {
+      padding: 48px;
+      background: radial-gradient(circle at 75% 20%, #523885 0%, #2d1f46 45%, #1b1529 100%);
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .login-showcase h1 {
+      font-size: 38px;
+      line-height: 1.1;
+      letter-spacing: -1.2px;
+      margin: 16px 0;
+    }
+
+    .login-showcase h1 span {
+      color: var(--purple);
+    }
+
+    .login-showcase p {
+      color: #d9cff0;
+      font-size: 15px;
+      margin: 0 0 24px;
+    }
+
+    .login-form-box {
+      padding: 48px 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .mobile-login-brand {
+      display: none;
+      margin-bottom: 20px;
+    }
+
+    .login-form-box h2 {
+      font-size: 28px;
+      margin: 6px 0 8px;
+    }
+
+    .login-form-box .sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 26px;
+    }
+
+    .field {
+      margin-bottom: 18px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 7px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: #13101d;
+      color: var(--text);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .field input:focus {
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.2);
+    }
+
+    .login-options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .login-options label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .login-options input[type="checkbox"] {
+      accent-color: var(--pink);
+      width: 16px;
+      height: 16px;
+    }
+
+    .login-error {
+      color: var(--pink);
+      font-size: 13px;
+      min-height: 20px;
+      margin: 10px 0 0;
+      font-weight: 600;
+    }
+
+    .login-divider {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin: 16px 0;
+      position: relative;
+    }
+
+    .login-divider::before,
+    .login-divider::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      width: 36%;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .login-divider::before { left: 0; }
+    .login-divider::after { right: 0; }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* ================= LAYOUT PRINCIPAL (PC + MOBILE) ================= */
+    .site {
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(16, 14, 24, 0.9);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 850;
+      letter-spacing: 0.3px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--purple), var(--pink));
+      color: #171222;
+      font-size: 19px;
+      flex-shrink: 0;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 9.5px;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-btn {
+      display: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.2s, background 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active-link {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .user-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 5px 7px 5px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .user-pill strong {
+      max-width: 110px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: bottom;
+    }
+
+    .logout-btn {
+      border: 0;
+      background: rgba(251, 113, 133, 0.16);
+      color: var(--pink);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .logout-btn:hover {
+      background: rgba(251, 113, 133, 0.28);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 52px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.06;
+      letter-spacing: -1.6px;
+      margin: 14px 0 18px;
+    }
+
+    h1 span {
+      color: var(--purple);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: clamp(15px, 1.5vw, 17px);
+      max-width: 540px;
+      margin: 0;
+    }
+
+    .hero-art {
+      min-height: 270px;
+      border-radius: 26px;
+      position: relative;
+      overflow: hidden;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: radial-gradient(circle at 75% 20%, #62469a 0, #382653 35%, #211a31 75%);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .soundwave {
+      height: 88px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .soundwave i {
+      width: 6px;
+      border-radius: 10px;
+      background: linear-gradient(var(--pink), var(--purple));
+      height: var(--h);
+      opacity: 0.95;
+    }
+
+    .hero-art strong {
+      display: block;
+      font-size: 22px;
+      margin-top: 8px;
+    }
+
+    .hero-art small {
+      color: #ddd2f2;
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      border: 0;
+      border-radius: 14px;
+      padding: 14px 22px;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+      transition: transform 0.15s, opacity 0.2s, background 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 13px;
+      border-radius: 12px;
+    }
+
+    .primary {
+      background: linear-gradient(120deg, var(--purple), var(--pink));
+      color: #160f20;
+    }
+
+    .secondary {
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    /* Seções */
+    section {
+      padding: 52px 0;
+      scroll-margin-top: 80px;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 26px;
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--pink);
+      font-weight: 850;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: clamp(26px, 3.2vw, 34px);
+      line-height: 1.15;
+      margin: 8px 0 12px;
+      letter-spacing: -0.7px;
+    }
+
+    .intro {
+      font-size: 15.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .card {
+      background: linear-gradient(145deg, var(--surface2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .card h3 {
+      margin: 12px 0 8px;
+      font-size: 18.5px;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: rgba(167, 139, 250, 0.15);
+      display: grid;
+      place-items: center;
+      font-size: 21px;
+    }
+
+    /* Grades Responsivas */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .steps {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .steps li {
+      background: linear-gradient(145deg, var(--surface2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .number {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(251, 113, 133, 0.15);
+      color: var(--pink);
+      font-weight: 900;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .steps strong {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .steps p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tip {
+      border-left: 4px solid var(--gold);
+      background: rgba(251, 191, 36, 0.08);
+      padding: 16px 20px;
+      border-radius: 0 16px 16px 0;
+      color: #e9dfc6;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 14px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      cursor: pointer;
+    }
+
+    .checklist input {
+      accent-color: var(--pink);
+      width: 17px;
+      height: 17px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .progress {
+      height: 10px;
+      background: #393047;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 16px 0 8px;
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--purple), var(--pink));
+      transition: width 0.25s;
+    }
+
+    .quote {
+      font-size: clamp(19px, 2.2vw, 23px);
+      font-weight: 750;
+      line-height: 1.4;
+      color: #fff;
+      margin: 14px 0;
+    }
+
+    .quote span {
+      color: var(--gold);
+    }
+
+    .faq-list {
+      background: linear-gradient(145deg, var(--surface2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 6px 24px;
+    }
+
+    details {
+      border-bottom: 1px solid var(--line);
+      padding: 16px 0;
+    }
+
+    details:last-child {
+      border-bottom: 0;
+    }
+
+    summary {
+      font-weight: 750;
+      font-size: 15.5px;
+      cursor: pointer;
+    }
+
+    details p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 10px 0 0;
+    }
+
+    .contact {
+      background: linear-gradient(145deg, #35254c, #211a31);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 26px;
+      padding: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .contact-text {
+      max-width: 680px;
+    }
+
+    .contact p {
+      color: #d0c5e0;
+      font-size: 14.5px;
+    }
+
+    .notice {
+      font-size: 12px;
+      color: #938aa3;
+      margin-top: 14px;
+      margin-bottom: 0;
+    }
+
+    footer {
+      padding: 32px 20px 44px;
+      text-align: center;
+      color: #938aa3;
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+      margin-top: 24px;
+    }
+
+    /* ================= PÁGINA DO ESTÚDIO DE PRÁTICA (VÍDEOS) ================= */
+    .studio-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 36px 0 12px;
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    .video-card {
+      background: linear-gradient(145deg, var(--surface2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .video-stage {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: radial-gradient(circle at 70% 25%, #553c88 0%, #261c3a 55%, #141020 100%);
+      border-bottom: 1px solid var(--line);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .video-stage.stage-drama {
+      background: radial-gradient(circle at 30% 20%, #73314d 0%, #301a2e 55%, #141020 100%);
+    }
+
+    .video-stage.stage-hero {
+      background: radial-gradient(circle at 75% 20%, #6b4e1e 0%, #32242c 55%, #141020 100%);
+    }
+
+    .video-stage.stage-comedy {
+      background: radial-gradient(circle at 25% 25%, #3d528a 0%, #20233d 55%, #141020 100%);
+    }
+
+    .stage-hud {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 2;
+    }
+
+    .badge-genre {
+      background: rgba(16, 14, 24, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .rec-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #fff;
+      background: rgba(16, 14, 24, 0.72);
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.8px;
+    }
+
+    .rec-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--muted);
+    }
+
+    .video-card.playing .rec-dot {
+      background: var(--pink);
+      box-shadow: 0 0 10px var(--pink);
+      animation: pulseRec 1s infinite;
+    }
+
+    @keyframes pulseRec {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .actor-visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      my-auto: 0;
+      z-index: 2;
+    }
+
+    .actor-avatar {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      display: grid;
+      place-items: center;
+      font-size: 32px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .video-card.playing .actor-avatar {
+      border-color: var(--gold);
+      transform: scale(1.06);
+    }
+
+    .mini-wave {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      height: 44px;
+    }
+
+    .mini-wave i {
+      width: 4px;
+      height: 12px;
+      border-radius: 6px;
+      background: linear-gradient(var(--pink), var(--purple));
+      transition: height 0.15s;
+    }
+
+    .video-card.playing .mini-wave i {
+      animation: eqBounce 0.6s ease-in-out infinite alternate;
+      animation-delay: calc(var(--d) * 0.1s);
+    }
+
+    .video-card.dub-muted.playing .mini-wave i {
+      background: var(--gold);
+    }
+
+    @keyframes eqBounce {
+      0% { height: 10px; }
+      100% { height: 42px; }
+    }
+
+    .subtitle-box {
+      background: rgba(10, 8, 16, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 9px 14px;
+      text-align: center;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #fff;
+      z-index: 2;
+      min-height: 44px;
+      display: grid;
+      place-items: center;
+    }
+
+    .subtitle-box span {
+      color: var(--gold);
+    }
+
+    .video-timeline {
+      height: 4px;
+      background: rgba(255, 255, 255, 0.15);
+      width: 100%;
+    }
+
+    .video-timeline-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--purple), var(--pink));
+      transition: width 0.15s linear;
+    }
+
+    .video-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .video-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--purple);
+      font-weight: 700;
+    }
+
+    .video-body h3 {
+      margin: 0;
+      font-size: 19px;
+      color: var(--text);
+    }
+
+    .script-box {
+      background: #13101d;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .script-box strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .video-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .dub-mode-active {
+      border-color: var(--gold) !important;
+      color: var(--gold) !important;
+      background: rgba(251, 191, 36, 0.12) !important;
+    }
+
+    .youtube-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #08070d;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .youtube-frame iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-description {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .video-controls a {
+      white-space: nowrap;
+    }
+
+    /* ================= ADAPTAÇÃO PARA TABLETS E CELULARES ================= */
+    @media (max-width: 960px) {
+      .login-wrapper {
+        grid-template-columns: 1fr;
+        max-width: 460px;
+      }
+
+      .login-showcase {
+        display: none;
+      }
+
+      .mobile-login-brand {
+        display: flex;
+      }
+
+      .login-form-box {
+        padding: 34px 26px;
+      }
+
+      .topbar-inner {
+        padding: 12px 18px;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+
+      .menu-btn {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      nav {
+        display: none;
+        width: 100%;
+        order: 3;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        padding-top: 10px;
+        border-top: 1px solid var(--line);
+      }
+
+      nav.open {
+        display: grid;
+      }
+
+      .hero {
+        padding: 38px 0 30px;
+      }
+
+      .hero-grid,
+      .grid-2,
+      .steps,
+      .studio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .grid-4 .card {
+        padding: 16px;
+      }
+
+      .steps li {
+        flex-direction: row;
+        align-items: flex-start;
+        padding: 18px;
+      }
+
+      section {
+        padding: 34px 0;
+      }
+
+      .contact {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .brand span > small {
+        display: none;
+      }
+
+      .user-pill span {
+        display: none;
+      }
+
+      .user-pill {
+        padding: 0;
+        border: 0;
+        background: transparent;
+      }
+
+      .logout-btn {
+        padding: 8px 12px;
+      }
+
+      .actions .btn {
+        flex: 1 1 auto;
+      }
+
+      .hero-art {
+        min-height: 200px;
+        padding: 22px;
+      }
+
+      .soundwave {
+        height: 68px;
+        gap: 5px;
+      }
+
+      .soundwave i {
+        width: 5px;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .faq-list {
+        padding: 4px 18px;
+      }
+
+      .video-controls .btn {
+        flex: 1 1 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; animation: none !important; }
+    }
+
+    .mic-practice { margin-top: 28px; }
+    .recorded-audio { display:block; width:100%; max-width:520px; margin:12px 0; }
+    #downloadRecording { margin-top: 8px; }
+    .practice-video-grid .video-card { min-width:0; }
+    @media (max-width: 760px) {
+      .mic-controls .btn { flex: 1 1 100%; }
+      .studio-top-bar { align-items:flex-start; }
+    }
+
+    .voice-filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:18px; }
+    .voice-filter { display:flex; flex-direction:column; gap:8px; font-size:13px; font-weight:800; color:var(--text); }
+    .voice-filter select { width:100%; padding:13px 14px; border-radius:12px; border:1px solid var(--line); background:#13101d; color:var(--text); font:inherit; }
+    .voice-clip-section { margin-top:28px; }
+    .voice-clip-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .voice-clip-card { min-width:0; padding:20px; border:1px solid var(--line); border-radius:18px; background:var(--surface); }
+    .voice-clip-card h3 { margin:5px 0 8px; }
+    .voice-clip-card p { color:var(--muted); line-height:1.55; }
+    .voice-clip-card audio { width:100%; margin:12px 0; }
+    .voice-clip-card .clip-number { color:var(--gold); font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .voice-clip-card .btn { width:100%; justify-content:center; }
+    .voice-clip-card.selected { border-color:var(--purple); box-shadow:0 0 0 2px rgba(167,139,250,.15); }
+    @media (max-width:760px) { .voice-filters,.voice-clip-grid { grid-template-columns:1fr; } }
+\n  </style>
+</head>
+<body>
+
+  <!-- ================= TELA DE LOGIN ================= -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-wrapper">
+      <div class="login-showcase">
+        <div>
+          <div class="brand">
+            <span class="brand-mark">🎙</span>
+            <span>DUBBING COMPANY<small>VOZ • ARTE • INTERPRETAÇÃO</small></span>
+          </div>
+          <h1>Entre no estúdio e descubra <span>a sua voz.</span></h1>
+          <p>Acesse o guia completo de dublagem, exercícios vocais interativos, dicas de teatro e seu checklist de evolução artística.</p>
+        </div>
+
+        <div class="hero-art" style="min-height: 190px; padding: 24px;">
+          <div class="soundwave" aria-hidden="true" style="height: 64px;">
+            <i style="--h:25%"></i><i style="--h:55%"></i><i style="--h:85%"></i><i style="--h:40%"></i><i style="--h:100%"></i><i style="--h:60%"></i><i style="--h:90%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:30%"></i>
+          </div>
+          <strong style="font-size: 18px;">Portal Dubbing Company</strong>
+          <small>Conteúdo educativo demonstrativo • Curitiba, PR</small>
+        </div>
+      </div>
+
+      <div class="login-form-box">
+        <div class="brand mobile-login-brand">
+          <span class="brand-mark">🎙</span>
+          <span>DUBBING COMPANY<small>VOZ • ARTE • INTERPRETAÇÃO</small></span>
+        </div>
+
+        <div class="section-kicker">Acesso à plataforma</div>
+        <h2>Bem-vindo(a) de volta</h2>
+        <p class="sub">Entre com seu e-mail e senha para acessar o guia completo da Dubbing Company. Neste protótipo, o acesso é demonstrativo.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="userName">Seu nome (opcional)</label>
+            <input type="text" id="userName" placeholder="Ex.: Alex Silva" autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="userEmail">E-mail</label>
+            <input type="email" id="userEmail" placeholder="voce@exemplo.com" required autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="userPass">Senha</label>
+            <input type="password" id="userPass" placeholder="••••••••" required autocomplete="current-password">
+          </div>
+
+          <div class="login-options">
+            <label><input type="checkbox" id="rememberMe" checked> Manter conectado</label>
+            <span>Login demonstrativo por e-mail</span>
+          </div>
+
+          <button type="submit" class="btn primary btn-full">Entrar</button>
+          <p class="login-error" id="loginError" aria-live="polite"></p>
+        </form>
+
+        <div class="login-divider">ou</div>
+
+        <button type="button" class="btn secondary btn-full" id="guestBtn">Entrar como visitante</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CONTEÚDO PRINCIPAL (PC + MOBILE) ================= -->
+  <div class="site hidden" id="mainSite">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#inicio" id="brandHomeLink">
+          <span class="brand-mark">🎙</span>
+          <span>DUBBING COMPANY<small>VOZ • ARTE • INTERPRETAÇÃO</small></span>
+        </a>
+
+        <div class="nav-actions">
+          <div class="user-pill">
+            <span>Olá, <strong id="displayUser">Visitante</strong></span>
+            <button type="button" class="logout-btn" id="logoutBtn" title="Sair da conta">Sair</button>
+          </div>
+          <button type="button" class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        </div>
+
+        <nav id="menu" aria-label="Navegação principal">
+          <a href="#sobre" data-page="home">Sobre</a>
+          <a href="#comecar" data-page="home">Como começar</a>
+          <a href="#teatro" data-page="home">Teatro</a>
+          <a href="#treino" data-page="home">Treine sua voz</a>
+          <a href="#estudio" id="navStudioLink" data-page="studio" style="color: var(--gold);">🎬 Conheça a Dublagem</a>
+          <a href="#praticar" id="navPracticeLink" data-page="practice">🎤 Treino com personagens</a>
+          <a href="#carreira" data-page="home">Carreira</a>
+          <a href="#faq" data-page="home">Dúvidas</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= PÁGINA 1: GUIA INICIAL ================= -->
+    <main class="container" id="homeView">
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Sua jornada começa aqui</div>
+            <h1>O mundo precisa ouvir <span>a sua voz.</span></h1>
+            <p>Descubra como dar os primeiros passos na dublagem, desenvolver sua interpretação e conhecer o caminho das artes cênicas.</p>
+            <div class="actions">
+              <button type="button" class="btn secondary" id="startPracticeBtn">Quero começar →</button>
+              <button type="button" class="btn primary" id="startStudioBtn">Conheça a Dublagem →</button>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-label="Ilustração abstrata de ondas sonoras">
+            <div class="soundwave" aria-hidden="true">
+              <i style="--h:20%"></i><i style="--h:42%"></i><i style="--h:68%"></i><i style="--h:35%"></i><i style="--h:90%"></i><i style="--h:55%"></i><i style="--h:100%"></i><i style="--h:45%"></i><i style="--h:75%"></i><i style="--h:30%"></i><i style="--h:60%"></i><i style="--h:85%"></i><i style="--h:38%"></i><i style="--h:66%"></i><i style="--h:25%"></i>
+            </div>
+            <strong>Não é só falar. É interpretar.</strong>
+            <small>Encontre intenção, emoção e verdade em cada fala.</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre">
+        <div class="section-header">
+          <div class="section-kicker">Conheça a proposta</div>
+          <h2>Sobre a Dubbing Company</h2>
+          <p class="intro">Um espaço de apresentação e orientação para quem sonha em trabalhar com a voz, a interpretação e o palco.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎬</div>
+          <h3>Da primeira aula ao microfone</h3>
+          <p>A dublagem une atuação, técnica vocal, leitura e sincronismo. O objetivo deste guia é mostrar o que estudar, como praticar e quais caminhos pesquisar antes de investir em uma formação.</p>
+        </div>
+        <div class="tip">Importante: confirme diretamente com a empresa os cursos disponíveis, endereço, valores, professores, certificações e datas de matrícula. Este site é um guia informativo e não anuncia turmas ou condições não confirmadas.</div>
+      </section>
+
+      <!-- COMO COMEÇAR -->
+      <section id="comecar">
+        <div class="section-header">
+          <div class="section-kicker">Primeiros passos</div>
+          <h2>Como entrar no mundo da dublagem?</h2>
+          <p class="intro">Você não precisa nascer com uma “voz perfeita”. O trabalho é construir técnica e interpretação com estudo e prática.</p>
+        </div>
+
+        <ol class="steps">
+          <li><span class="number">1</span><div><strong>Estude interpretação</strong><p>Aprenda a entender o personagem, seus objetivos, sentimentos e contexto antes de dizer a fala.</p></div></li>
+          <li><span class="number">2</span><div><strong>Conheça teatro e artes cênicas</strong><p>Aulas de teatro ajudam com presença, expressão corporal, improvisação, escuta e construção de personagens.</p></div></li>
+          <li><span class="number">3</span><div><strong>Cuide da voz e da dicção</strong><p>Pratique articulação, respiração e leitura em voz alta sem forçar a garganta. Um profissional pode orientar sua técnica.</p></div></li>
+          <li><span class="number">4</span><div><strong>Faça formação específica em dublagem</strong><p>Procure cursos com prática diante do microfone, direção, sincronismo labial e estudo de roteiro.</p></div></li>
+          <li><span class="number">5</span><div><strong>Conheça os requisitos profissionais</strong><p>Pesquise as regras atuais da sua região para atuação profissional, registro e documentação. Pergunte à escola o que o curso oferece e o que não oferece.</p></div></li>
+          <li><span class="number">6</span><div><strong>Pratique e construa experiência</strong><p>Participe de exercícios, peças, leituras dramáticas e projetos autorizados. Peça feedback e acompanhe sua evolução.</p></div></li>
+        </ol>
+      </section>
+
+      <!-- TEATRO -->
+      <section id="teatro">
+        <div class="section-header">
+          <div class="section-kicker">A base da atuação</div>
+          <h2>Por que estudar teatro?</h2>
+          <p class="intro">O teatro é uma excelente escola para quem quer interpretar personagens — inclusive em frente a um microfone.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card"><div class="icon">🎭</div><h3>Expressão</h3><p>Reconhecer e transmitir emoções com verdade.</p></div>
+          <div class="card"><div class="icon">🧠</div><h3>Improviso</h3><p>Reagir, escutar e criar no momento presente.</p></div>
+          <div class="card"><div class="icon">🗣️</div><h3>Voz e corpo</h3><p>Desenvolver presença, articulação e consciência corporal.</p></div>
+          <div class="card"><div class="icon">🤝</div><h3>Trabalho em grupo</h3><p>Contracenar, colaborar e receber direção.</p></div>
+        </div>
+
+        <div class="card">
+          <h3>O que procurar em uma escola de teatro?</h3>
+          <ul>
+            <li>Improvisação e jogos teatrais.</li>
+            <li>Interpretação de texto e criação de personagem.</li>
+            <li>Expressão corporal e vocal.</li>
+            <li>Apresentações práticas e orientação individual.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TREINO -->
+      <section id="treino">
+        <div class="section-header">
+          <div class="section-kicker">Prática guiada</div>
+          <h2>Seu treino de voz</h2>
+          <p class="intro">Faça os exercícios com conforto. Pare se sentir dor, rouquidão ou cansaço vocal.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Rotina inicial de 5 minutos</h3>
+            <ol style="padding-left:20px;color:var(--muted);font-size:14.5px">
+              <li>Relaxe ombros, mandíbula e pescoço.</li>
+              <li>Respire tranquilamente, sem prender o ar.</li>
+              <li>Leia um pequeno parágrafo devagar e com clareza.</li>
+              <li>Repita a mesma frase com alegria, medo e surpresa.</li>
+              <li>Grave sua leitura e perceba o que pode melhorar.</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>Desafio: a mesma frase, três emoções</h3>
+            <p class="quote">“Eu sabia que você <span>voltaria</span>.”</p>
+            <p>Imagine a fala como alguém feliz, depois desconfiado e por fim emocionado. Mude a intenção — não apenas o volume.</p>
+            <button type="button" class="btn primary" id="phraseBtn" style="margin-top: 8px;">Sortear uma emoção</button>
+            <p id="emotion" aria-live="polite" style="font-weight:800;color:var(--gold);margin:14px 0 0">Toque para receber um desafio.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARREIRA -->
+      <section id="carreira">
+        <div class="section-header">
+          <div class="section-kicker">Construindo seu caminho</div>
+          <h2>Como se preparar para a carreira</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Habilidades importantes</h3>
+            <ul>
+              <li>Interpretação e construção de personagens.</li>
+              <li>Leitura fluente e compreensão de texto.</li>
+              <li>Dicção, respiração e resistência vocal saudável.</li>
+              <li>Sincronismo, ritmo e atenção à direção.</li>
+              <li>Disciplina, pontualidade e colaboração.</li>
+            </ul>
+          </div>
+
+          <div class="card checklist">
+            <h3>Meu checklist de iniciante</h3>
+            <p>Marque o que você já começou a desenvolver:</p>
+            <label><input type="checkbox" class="task"> Pesquisei cursos de teatro e interpretação.</label>
+            <label><input type="checkbox" class="task"> Pesquisei cursos específicos de dublagem.</label>
+            <label><input type="checkbox" class="task"> Comecei a praticar leitura em voz alta.</label>
+            <label><input type="checkbox" class="task"> Gravei uma leitura para avaliar minha evolução.</label>
+            <label><input type="checkbox" class="task"> Verifiquei requisitos profissionais e custos.</label>
+            <div class="progress"><span id="progressBar"></span></div>
+            <small id="progressText" style="color:var(--muted)">0 de 5 etapas concluídas</small>
+          </div>
+        </div>
+
+        <div class="tip">Dica: não compre um curso apenas por promessas de fama ou trabalho garantido. Peça contrato, carga horária, conteúdo programático, política de cancelamento e informações verificáveis sobre os docentes.</div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq">
+        <div class="section-header">
+          <div class="section-kicker">Perguntas frequentes</div>
+          <h2>Dúvidas de quem está começando</h2>
+        </div>
+
+        <div class="faq-list">
+          <details><summary>Preciso ter uma voz bonita?</summary><p>Não. Dublagem é atuação. A voz é uma ferramenta que pode ser treinada; interpretação, escuta e técnica são fundamentais.</p></details>
+          <details><summary>Preciso fazer teatro antes?</summary><p>Não é uma regra universal, mas estudar teatro e interpretação pode ajudar muito a desenvolver as bases da atuação.</p></details>
+          <details><summary>Posso começar sem experiência?</summary><p>Sim. Procure uma formação adequada ao nível iniciante e avance com prática, orientação e constância.</p></details>
+          <details><summary>Um curso garante trabalho como dublador?</summary><p>Desconfie de garantias. Um curso pode ensinar e preparar, mas oportunidades profissionais dependem de diversos fatores e não são asseguradas pela matrícula.</p></details>
+          <details><summary>Como saber se um curso é confiável?</summary><p>Confira a identidade da instituição, professores, conteúdo, aulas práticas, contrato, preço total e avaliações independentes. Tire dúvidas por canais oficiais.</p></details>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato">
+        <div class="contact">
+          <div class="contact-text">
+            <div class="section-kicker">Próximo passo</div>
+            <h2>Quer conhecer a formação?</h2>
+            <p>Antes de se matricular, entre em contato com a Dubbing Company por um canal oficial e confirme se há turmas em Curitiba, como funciona a seleção e quais são os requisitos.</p>
+            <p class="notice">Os dados de contato e informações comerciais da empresa devem ser inseridos após confirmação em fonte oficial. Nenhum telefone, endereço, preço ou turma foi inventado neste modelo.</p>
+          </div>
+          <a class="btn primary" href="#inicio" style="white-space: nowrap;">Voltar ao início ↑</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= PÁGINA 2: ESTÚDIO DE PRÁTICA COM VÍDEOS REAIS ================= -->
+    <main class="container hidden" id="studioView">
+      <div class="studio-top-bar">
+        <div>
+          <div class="eyebrow">Conheça a Dublagem • Bastidores, técnica e confiança</div>
+          <h1 style="margin: 8px 0 10px;">Descubra o universo da <span>dublagem.</span></h1>
+          <p class="intro" style="max-width: 720px;">Conheça os estúdios, entenda como funciona o trabalho dos dubladores e descubra como desenvolver interpretação, versatilidade vocal e confiança para começar.</p>
+        </div>
+        <button type="button" class="btn secondary" id="backHomeBtn">← Voltar ao guia</button>
+      </div>
+
+      <div class="tip" style="margin-bottom:24px;">
+        <strong>Como usar:</strong> assista primeiro ao vídeo normalmente. Depois, clique em <em>Modo Dublar</em> para silenciar o áudio do YouTube e repetir a interpretação por conta própria. O vídeo continua sendo reproduzido; use as legendas ou a fala original como referência visual. O site não cria nem imita vozes.
+      </div>
+
+      <section class="learning-intro" style="margin: 10px 0 26px;">
+        <div class="section-header">
+          <div class="section-kicker">Muito além de uma voz bonita</div>
+          <h2>O que existe por trás de uma dublagem?</h2>
+          <p class="intro">Dublar é atuar com a voz. Cada personagem pede escolhas diferentes — e versatilidade nasce de observação, estudo e prática, não de tentar copiar alguém perfeitamente.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card"><div class="icon">🎚️</div><h3>Conheça o estúdio</h3><p>Entenda a cabine, o microfone, os fones, a tela de referência e o trabalho em equipe com direção e técnicos.</p></div>
+          <div class="card"><div class="icon">🎭</div><h3>Interprete personagens</h3><p>Descubra o que o personagem sente, deseja e tenta comunicar antes de começar a falar.</p></div>
+          <div class="card"><div class="icon">🗣️</div><h3>Explore sua versatilidade</h3><p>Experimente intenções, ritmos e personagens diferentes sem forçar sua garganta ou tentar mudar sua voz de forma desconfortável.</p></div>
+          <div class="card"><div class="icon">✨</div><h3>Ganhe confiança</h3><p>Errar faz parte do aprendizado. Comece em casa, pratique no seu ritmo e evolua com orientação e feedback.</p></div>
+        </div>
+        <div class="tip">Não existe uma única voz de dublador. O que faz diferença é a interpretação, a escuta, a técnica e a capacidade de receber direção. Você não precisa ter medo de começar como iniciante.</div>
+      </section>
+
+      <div class="studio-grid">
+        <article class="video-card">
+          <div class="youtube-frame">
+            <iframe id="yt-player-0"
+              src="https://www.youtube-nocookie.com/embed/cqiGo4pzaxc?enablejsapi=1&rel=0"
+              title="Wendel Bezerra — Meu estúdio novo"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-body">
+            <div class="video-meta"><span>🎙 Wendel Bezerra</span><span>Canal do dublador</span></div>
+            <h3>Conhecendo um estúdio de dublagem</h3>
+            <p class="video-description">Wendel apresenta seu estúdio e mostra um pouco do ambiente profissional de gravação. Use o vídeo para observar a estrutura e conhecer o espaço de trabalho.</p>
+            <div class="video-controls">
+              <button type="button" class="btn primary btn-sm dub-toggle" data-player="0">🎤 Ativar modo dublar (silenciar)</button>
+              <a class="btn secondary btn-sm" href="https://www.youtube.com/watch?v=cqiGo4pzaxc" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="youtube-frame">
+            <iframe id="yt-player-1"
+              src="https://www.youtube-nocookie.com/embed/0T5j1dP93Kw?enablejsapi=1&rel=0"
+              title="Glauco Marques — entrevista à Netflix Brasil"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-body">
+            <div class="video-meta"><span>🎙 Glauco Marques</span><span>Netflix Brasil</span></div>
+            <h3>O Zoro, o He-Man e o segredo do perfil do Glauco</h3>
+            <p class="video-description">Entrevista com Glauco Marques sobre personagens, vozes e seu trabalho como dublador. Observe como ele comenta a construção de diferentes interpretações.</p>
+            <div class="video-controls">
+              <button type="button" class="btn primary btn-sm dub-toggle" data-player="1">🎤 Ativar modo dublar (silenciar)</button>
+              <a class="btn secondary btn-sm" href="https://www.youtube.com/watch?v=0T5j1dP93Kw" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="youtube-frame">
+            <iframe id="yt-player-2"
+              src="https://www.youtube-nocookie.com/embed/gAv89fX6Obk?enablejsapi=1&rel=0"
+              title="Alexandre Moreno e seus personagens — Dubla Mídia Brasil"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-body">
+            <div class="video-meta"><span>🎙 Alexandre Moreno</span><span>Dubla Mídia Brasil</span></div>
+            <h3>Alexandre Moreno e seus personagens</h3>
+            <p class="video-description">Compilação de personagens associados ao trabalho de Alexandre Moreno. Compare as intenções e as características interpretativas apresentadas no vídeo.</p>
+            <div class="video-controls">
+              <button type="button" class="btn primary btn-sm dub-toggle" data-player="2">🎤 Ativar modo dublar (silenciar)</button>
+              <a class="btn secondary btn-sm" href="https://www.youtube.com/watch?v=gAv89fX6Obk" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="youtube-frame">
+            <iframe id="yt-player-3"
+              src="https://www.youtube-nocookie.com/embed/CzYFgmWJr8Y?enablejsapi=1&rel=0"
+              title="A dublagem de One Piece com Glauco Marques — JBox TV"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-body">
+            <div class="video-meta"><span>🎙 Glauco Marques</span><span>JBox TV</span></div>
+            <h3>Bate-papo sobre a dublagem de One Piece</h3>
+            <p class="video-description">Conversa com Glauco Marques sobre a direção da dublagem de One Piece e seu trabalho como voz do Zoro. Preste atenção às explicações sobre atuação e direção.</p>
+            <div class="video-controls">
+              <button type="button" class="btn primary btn-sm dub-toggle" data-player="3">🎤 Ativar modo dublar (silenciar)</button>
+              <a class="btn secondary btn-sm" href="https://www.youtube.com/watch?v=CzYFgmWJr8Y" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="tip" style="margin-top:24px;">
+        <strong>Nota sobre os conteúdos:</strong> os vídeos são incorporados diretamente do YouTube e continuam sob controle de seus respectivos canais. Nem todos mostram uma sessão contínua de gravação; alguns são entrevistas, apresentações de personagens ou visitas a estúdios. A disponibilidade e a incorporação dependem das configurações de cada vídeo e do YouTube.
+      </div>
+
+      <div class="card" style="margin-top:28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;">
+        <div>
+          <div class="section-kicker">Continue evoluindo</div>
+          <h3 style="margin:4px 0;">Quer revisar os passos teóricos e seu checklist?</h3>
+          <p style="margin:0;">Volte para a página principal para acompanhar sua lista de tarefas e dicas de formação.</p>
+        </div>
+        <button type="button" class="btn primary" id="backHomeBottomBtn">← Voltar para o guia completo</button>
+      </div>
+    </main>
+
+    <!-- ================= PÁGINA 3: TESTE VOCAL COM TRECHOS DE ÁUDIO ================= -->
+    <main class="container hidden" id="practiceView">
+      <div class="studio-top-bar">
+        <div>
+          <div class="eyebrow">Choice Voice • Teste vocal</div>
+          <h1 style="margin: 8px 0 10px;">Escolha uma voz e <span>interprete.</span></h1>
+          <p class="intro" style="max-width: 760px;">Ouça pequenos trechos dos personagens, escolha uma fala e grave sua própria versão. Sem vídeos, sem links externos e sem voz gerada por IA.</p>
+        </div>
+        <button type="button" class="btn secondary" id="practiceBackHomeBtn">← Voltar ao início</button>
+      </div>
+
+      <div class="tip" style="margin-bottom:24px;">
+        <strong>Como funciona:</strong> selecione uma coleção e um personagem. Ouça o áudio original, leia a fala e clique em “Quero dublar este trecho”. Depois, grave sua interpretação com o microfone e escute o resultado.
+      </div>
+
+      <section class="card voice-selector">
+        <div class="section-kicker">Biblioteca de vozes</div>
+        <h2>Escolha sua referência</h2>
+        <div class="voice-filters">
+          <label class="voice-filter">Coleção
+            <select id="voicePackSelect">
+              <option value="gato">Gato de Botas 2 — Cena do Bar</option>
+              <option value="davy">Davy Jones — Monster de Café</option>
+            </select>
+          </label>
+          <label class="voice-filter">Personagem
+            <select id="voiceCharacterSelect"></select>
+          </label>
+        </div>
+        <p class="notice" id="voiceCollectionNote">Trechos de áudio enviados para este projeto.</p>
+      </section>
+
+      <section class="voice-clip-section">
+        <div class="section-header">
+          <div class="section-kicker">Trechos disponíveis</div>
+          <h2>Ouça e escolha uma fala</h2>
+          <p class="intro">Cada cartão contém somente um trecho de áudio e sua fala correspondente.</p>
+        </div>
+        <div class="voice-clip-grid" id="voiceClipGrid"></div>
+      </section>
+
+      <section class="card mic-practice" id="voiceRecorderPanel" style="margin-top:28px;">
+        <div class="section-kicker">Sua interpretação</div>
+        <h2>Grave sua versão</h2>
+        <p id="selectedVoiceLine">Primeiro, escolha um trecho acima para dublar.</p>
+        <div class="mic-controls" style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
+          <button type="button" class="btn primary" id="recordStartBtn" disabled>🎙️ Começar gravação</button>
+          <button type="button" class="btn secondary" id="recordStopBtn" disabled>■ Parar gravação</button>
+          <button type="button" class="btn secondary" id="recordClearBtn" disabled>Apagar gravação</button>
+        </div>
+        <p id="recordStatus" class="notice" role="status" aria-live="polite">Escolha uma fala e permita o acesso ao microfone quando o navegador solicitar.</p>
+        <audio id="recordedAudio" controls class="recorded-audio" hidden></audio>
+        <a id="downloadRecording" class="btn secondary btn-sm" hidden download="minha-interpretacao.webm">Baixar minha gravação ↓</a>
+        <p class="notice" style="margin-top:18px;">Privacidade: sua gravação é processada localmente no navegador e não é enviada a um servidor por este site. Para usar o microfone, abra o site por HTTPS ou em localhost.</p>
+      </section>
+
+      <div class="card" style="margin-top:24px;">
+        <h3>Desafie sua versatilidade</h3>
+        <p>Repita a mesma fala com intenções diferentes, como mistério, coragem, surpresa ou humor. O objetivo é treinar interpretação e encontrar seu próprio jeito de dar vida ao personagem, sem forçar a voz.</p>
+        <button type="button" class="btn primary" id="practiceEmotionBtn">Sortear uma intenção</button>
+        <p id="practiceEmotion" aria-live="polite" style="font-weight:800;color:var(--gold);margin:14px 0 0">Clique para receber uma intenção de atuação.</p>
+      </div>
+    </main>
+
+    <footer>
+      <strong>DUBBING COMPANY</strong><br>
+      Sua voz. Sua arte. Sua interpretação.<br><br>
+      <span>Conteúdo educativo demonstrativo • Curitiba, PR</span>
+    </footer>
+  </div>
+
+  <script>
+    // ================= LOGIN E SESSÃO =================
+    const loginScreen = document.getElementById('loginScreen');
+    const mainSite = document.getElementById('mainSite');
+    const loginForm = document.getElementById('loginForm');
+    const loginError = document.getElementById('loginError');
+    const displayUser = document.getElementById('displayUser');
+    const guestBtn = document.getElementById('guestBtn');
+    const logoutBtn = document.getElementById('logoutBtn');
+
+    // ================= NAVEGAÇÃO ENTRE PÁGINAS (GUIA <-> ESTÚDIO) =================
+    const homeView = document.getElementById('homeView');
+    const studioView = document.getElementById('studioView');
+    const practiceView = document.getElementById('practiceView');
+    const startStudioBtn = document.getElementById('startStudioBtn');
+    const startPracticeBtn = document.getElementById('startPracticeBtn');
+    const navStudioLink = document.getElementById('navStudioLink');
+    const navPracticeLink = document.getElementById('navPracticeLink');
+    const backHomeBtn = document.getElementById('backHomeBtn');
+    const backHomeBottomBtn = document.getElementById('backHomeBottomBtn');
+    const practiceBackHomeBtn = document.getElementById('practiceBackHomeBtn');
+    const brandHomeLink = document.getElementById('brandHomeLink');
+
+    // Menu Mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const menu = document.getElementById('menu');
+
+    function closeMobileMenu() {
+      menu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }
+
+    menuBtn.addEventListener('click', () => {
+      const opened = menu.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(opened));
+      menuBtn.textContent = opened ? '✕' : '☰';
+    });
+
+    function showStudioPage() {
+      stopAllScenes();
+      stopMicrophone();
+      homeView.classList.add('hidden');
+      practiceView.classList.add('hidden');
+      studioView.classList.remove('hidden');
+      navStudioLink.classList.add('active-link');
+      navPracticeLink.classList.remove('active-link');
+      closeMobileMenu();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showPracticePage() {
+      stopAllScenes();
+      stopMicrophone();
+      homeView.classList.add('hidden');
+      studioView.classList.add('hidden');
+      practiceView.classList.remove('hidden');
+      navStudioLink.classList.remove('active-link');
+      navPracticeLink.classList.add('active-link');
+      closeMobileMenu();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showHomePage(targetHash) {
+      stopAllScenes();
+      stopMicrophone();
+      studioView.classList.add('hidden');
+      practiceView.classList.add('hidden');
+      homeView.classList.remove('hidden');
+      navStudioLink.classList.remove('active-link');
+      navPracticeLink.classList.remove('active-link');
+      closeMobileMenu();
+
+      if (targetHash) {
+        const el = document.querySelector(targetHash);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    startStudioBtn.addEventListener('click', showStudioPage);
+    startPracticeBtn.addEventListener('click', showPracticePage);
+    navPracticeLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      showPracticePage();
+    });
+    practiceBackHomeBtn.addEventListener('click', () => showHomePage('#inicio'));
+    navStudioLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      showStudioPage();
+    });
+    backHomeBtn.addEventListener('click', () => showHomePage('#inicio'));
+    backHomeBottomBtn.addEventListener('click', () => showHomePage('#inicio'));
+    brandHomeLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      showHomePage('#inicio');
+    });
+
+    menu.querySelectorAll('a[data-page="home"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const hash = link.getAttribute('href');
+        showHomePage(hash);
+      });
+    });
+
+    function enterSite(name) {
+      displayUser.textContent = name || 'Visitante';
+      loginScreen.classList.add('hidden');
+      mainSite.classList.remove('hidden');
+      showHomePage('#inicio');
+    }
+
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nameInput = document.getElementById('userName').value.trim();
+      const emailInput = document.getElementById('userEmail').value.trim();
+      const passInput = document.getElementById('userPass').value;
+      const remember = document.getElementById('rememberMe').checked;
+
+      if (!emailInput || !emailInput.includes('@')) {
+        loginError.textContent = 'Por favor, insira um e-mail válido.';
+        return;
+      }
+      if (passInput.length < 4) {
+        loginError.textContent = 'A senha deve ter pelo menos 4 caracteres.';
+        return;
+      }
+
+      loginError.textContent = '';
+      const userLabel = nameInput || emailInput.split('@')[0];
+
+      if (remember) {
+        localStorage.setItem('dubbing_user', userLabel);
+      } else {
+        localStorage.removeItem('dubbing_user');
+      }
+
+      enterSite(userLabel);
+    });
+
+    guestBtn.addEventListener('click', () => {
+      localStorage.removeItem('dubbing_user');
+      enterSite('Visitante');
+    });
+
+    logoutBtn.addEventListener('click', () => {
+      stopAllScenes();
+      stopMicrophone();
+      localStorage.removeItem('dubbing_user');
+      closeMobileMenu();
+      mainSite.classList.add('hidden');
+      loginScreen.classList.remove('hidden');
+      loginForm.reset();
+    });
+
+    // ================= PLAYER DO YOUTUBE E MODO DUBLAR =================
+    // Nenhuma voz é sintetizada ou clonada. O modo dublar apenas silencia
+    // o vídeo incorporado para que o usuário pratique com a própria voz.
+    const youtubePlayers = {};
+    const dubModes = {};
+
+    function stopAllScenes() {
+      Object.values(youtubePlayers).forEach(player => {
+        try {
+          if (player && typeof player.pauseVideo === 'function') player.pauseVideo();
+        } catch (error) {
+          // O player pode ainda estar carregando.
+        }
+      });
+    }
+
+    function updateDubButton(index) {
+      const button = document.querySelector(`.dub-toggle[data-player="${index}"]`);
+      if (!button) return;
+      const active = Boolean(dubModes[index]);
+      button.textContent = active
+        ? '🔊 Restaurar áudio original'
+        : '🎤 Ativar modo dublar (silenciar)';
+      button.classList.toggle('dub-mode-active', active);
+    }
+
+    function toggleDubMode(index) {
+      dubModes[index] = !dubModes[index];
+      const player = youtubePlayers[index];
+      if (player) {
+        try {
+          if (dubModes[index]) player.mute();
+          else player.unMute();
+        } catch (error) {
+          console.warn('Não foi possível alterar o áudio deste vídeo.', error);
+        }
+      }
+      updateDubButton(index);
+    }
+
+    document.querySelectorAll('.dub-toggle').forEach(button => {
+      button.addEventListener('click', () => {
+        toggleDubMode(Number(button.dataset.player));
+      });
+    });
+
+
+    // ================= BIBLIOTECA LOCAL DE TRECHOS DE VOZ =================
+    // Arquivos MP3 extraídos dos dois pacotes enviados pelo usuário.
+    const voiceClips = [{"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "01_Dava Jonas", "caption": "“Então tem... Ah ta escrito aqui ó: alergênicos informando... Contém leite! Então, contém leite! Então é um monster com leite!”", "src": "assets/voices/davy_01_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "02_Dava Jonas", "caption": "“E tem o que??? Aí, interessante. Aqui tem oito gramas de proteína!”", "src": "assets/voices/davy_02_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "03_Dava Jonas", "caption": "“Ó... hm... hm...”", "src": "assets/voices/davy_03_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "04_Dava Jonas", "caption": "“Olha só que louco, cara! Parece um café com leite. Você olhando daqui, né?”", "src": "assets/voices/davy_04_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "05_Dava Jonas", "caption": "“Vamo ve”", "src": "assets/voices/davy_05_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "06_Dava Jonas", "caption": "“hm... O cheiro é ótimo, tá?”", "src": "assets/voices/davy_06_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "07_Dava Jonas", "caption": "“Tsc! No finalzinhuu vem um negocinhuuu”", "src": "assets/voices/davy_07_Dava_Jonas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Dono do Bar", "line": "01_Dono do Bar", "caption": "“Saideira, senhor gato.”", "src": "assets/voices/gato_01_Dono_do_Bar.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "01_Gato de Botas", "caption": "“Eu sou el Gato de Botas, não sou gato de estimação!”", "src": "assets/voices/gato_01_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "01_Morte", "caption": "“(Assobio da morte)”", "src": "assets/voices/gato_01_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Dono do Bar", "line": "02_Dono do Bar", "caption": "“(Aaah!) A mimosa fica lá nos fundos.”", "src": "assets/voices/gato_02_Dono_do_Bar.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "02_Gato de Botas", "caption": "“Aquele médico é um charlatão louco, devia só cortar cabelo.”", "src": "assets/voices/gato_02_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "02_Morte", "caption": "“Ora, Ora. Se não é o próprio Gato de Botas, em carne e osso.”", "src": "assets/voices/gato_02_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "03_Gato de Botas", "caption": "“Desce um purinho, direto da vaca!”", "src": "assets/voices/gato_03_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "03_Morte", "caption": "“Olha aí, o famoso chapéu, a pena e é claro, as botas. Meus comprimentos ao seu sapateiro.”", "src": "assets/voices/gato_03_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "04_Gato de Botas", "caption": "“Se aposentar. Você é bonitão demais pra se aposentar.”", "src": "assets/voices/gato_04_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "04_Morte", "caption": "“Aí! Eu nunca faço isso, mas... Pode me dar um autógrafo? Eu sigo você há muito tempo. Assina bem aqui!”", "src": "assets/voices/gato_04_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "05_Gato de Botas", "caption": "“Oi.”", "src": "assets/voices/gato_05_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "05_Morte", "caption": "“É. Fiquei sabendo.”", "src": "assets/voices/gato_05_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "06_Gato de Botas", "caption": "“Obrigado! É um prazer cochecê-lo também.”", "src": "assets/voices/gato_06_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "06_Morte", "caption": "“Tem sempre um que acha que vai poder me derrotar. Mas ninguém nunca escapou de mim.”", "src": "assets/voices/gato_06_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "07_Gato de Botas", "caption": "“(Risadas) El Gato de Bota ri na cara da morte. Caçador de recompensa!”", "src": "assets/voices/gato_07_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "07_Morte", "caption": "“Lento. Lerdo. Leso. (Risadas)”", "src": "assets/voices/gato_07_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "08_Gato de Botas", "caption": "“Vai ver que essa recompensa não vai ser fácil de conseguir. Isso eu garanto!”", "src": "assets/voices/gato_08_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "08_Morte", "caption": "“Não está fazendo jus a lenda. Gato!”", "src": "assets/voices/gato_08_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "09_Gato de Botas", "caption": "“Ok. Vamos acabar com isso. Enfrente-me se for capaz!”", "src": "assets/voices/gato_09_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "09_Morte", "caption": "“(Fungando) Aaah! Eu ADORO o CHEIRO de MEDO!”", "src": "assets/voices/gato_09_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "10_Gato de Botas", "caption": "“Ok. Chega de brincadeira!”", "src": "assets/voices/gato_10_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "10_Morte", "caption": "“Qual é o problema? Suas vidas estão passando diante dos seus olho? Pega a espada! Pega! Sua! Espada!”", "src": "assets/voices/gato_10_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "11_Gato de Botas", "caption": "“(Grunhidos de batalha)”", "src": "assets/voices/gato_11_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "11_Morte", "caption": "“(Assobio da Morte)”", "src": "assets/voices/gato_11_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "12_Gato de Botas", "caption": "“(Grunhidos de batalha)”", "src": "assets/voices/gato_12_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "12_Morte", "caption": "“Corre, corre, gatito!”", "src": "assets/voices/gato_12_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "13_Gato de Botas", "caption": "“(Argh!)”", "src": "assets/voices/gato_13_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "14_Gato de Botas", "caption": "“(Arf, arf, arf...)”", "src": "assets/voices/gato_14_Gato_de_Botas.mp3"}];
+    const voicePackSelect = document.getElementById('voicePackSelect');
+    const voiceCharacterSelect = document.getElementById('voiceCharacterSelect');
+    const voiceClipGrid = document.getElementById('voiceClipGrid');
+    const selectedVoiceLine = document.getElementById('selectedVoiceLine');
+    let selectedVoiceClip = null;
+
+    function renderVoiceCharacters() {
+      const pack = voicePackSelect.value;
+      const characters = [...new Set(voiceClips.filter(c => c.pack === pack).map(c => c.character))];
+      voiceCharacterSelect.innerHTML = characters.map(name => `<option value="${name.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">${name}</option>`).join('');
+      renderVoiceClips();
+    }
+
+    function renderVoiceClips() {
+      const pack = voicePackSelect.value;
+      const character = voiceCharacterSelect.value;
+      const filtered = voiceClips.filter(c => c.pack === pack && c.character === character);
+      voiceClipGrid.innerHTML = filtered.map((clip, index) => `
+        <article class="voice-clip-card" data-clip-src="${clip.src}">
+          <div class="clip-number">Trecho ${String(index + 1).padStart(2, '0')}</div>
+          <h3>${clip.character}</h3>
+          <p>${clip.caption || 'Trecho de interpretação / expressão vocal.'}</p>
+          <audio controls preload="none" src="${clip.src}"></audio>
+          <button type="button" class="btn primary btn-sm choose-voice-clip">Quero dublar este trecho</button>
+        </article>
+      `).join('');
+      voiceClipGrid.querySelectorAll('.choose-voice-clip').forEach(button => {
+        button.addEventListener('click', () => {
+          const card = button.closest('.voice-clip-card');
+          const clip = filtered.find(item => item.src === card.dataset.clipSrc);
+          selectedVoiceClip = clip;
+          voiceClipGrid.querySelectorAll('.voice-clip-card').forEach(el => el.classList.remove('selected'));
+          card.classList.add('selected');
+          selectedVoiceLine.textContent = `${clip.character} — ${clip.caption || clip.line}`;
+          recordStartBtn.disabled = false;
+          recordStatus.textContent = 'Trecho selecionado. Agora você pode iniciar sua gravação.';
+          document.getElementById('voiceRecorderPanel').scrollIntoView({behavior:'smooth', block:'center'});
+        });
+      });
+    }
+
+    voicePackSelect.addEventListener('change', renderVoiceCharacters);
+    voiceCharacterSelect.addEventListener('change', renderVoiceClips);
+    renderVoiceCharacters();
+
+    // ================= GRAVAÇÃO LOCAL DO MICROFONE =================
+    // O áudio capturado não é enviado a nenhum servidor.
+    const recordStartBtn = document.getElementById('recordStartBtn');
+    const recordStopBtn = document.getElementById('recordStopBtn');
+    const recordClearBtn = document.getElementById('recordClearBtn');
+    const recordStatus = document.getElementById('recordStatus');
+    const recordedAudio = document.getElementById('recordedAudio');
+    const downloadRecording = document.getElementById('downloadRecording');
+    let micStream = null;
+    let mediaRecorder = null;
+    let recordedChunks = [];
+    let recordingUrl = null;
+
+    function stopMicrophone() {
+      if (mediaRecorder && mediaRecorder.state === 'recording') {
+        mediaRecorder.stop();
+        recordStopBtn.disabled = true;
+        recordStartBtn.disabled = false;
+      } else if (micStream) {
+        micStream.getTracks().forEach(track => track.stop());
+        micStream = null;
+      }
+    }
+
+    function clearRecording() {
+      if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+      recordingUrl = null;
+      recordedChunks = [];
+      recordedAudio.pause();
+      recordedAudio.removeAttribute('src');
+      recordedAudio.hidden = true;
+      downloadRecording.hidden = true;
+      recordClearBtn.disabled = true;
+    }
+
+    recordStartBtn.addEventListener('click', async () => {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+        recordStatus.textContent = 'Seu navegador não oferece gravação de áudio aqui. Atualize o navegador e abra o site por HTTPS ou localhost.';
+        return;
+      }
+      try {
+        clearRecording();
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const mimeType = MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? 'audio/webm;codecs=opus' : '';
+        mediaRecorder = new MediaRecorder(micStream, mimeType ? { mimeType } : undefined);
+        recordedChunks = [];
+        mediaRecorder.addEventListener('dataavailable', event => {
+          if (event.data && event.data.size > 0) recordedChunks.push(event.data);
+        });
+        mediaRecorder.addEventListener('stop', () => {
+          const blob = new Blob(recordedChunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+          recordingUrl = URL.createObjectURL(blob);
+          recordedAudio.src = recordingUrl;
+          recordedAudio.hidden = false;
+          downloadRecording.href = recordingUrl;
+          downloadRecording.hidden = false;
+          recordClearBtn.disabled = false;
+          recordStatus.textContent = 'Gravação concluída! Escute sua interpretação ou baixe o áudio para guardar.';
+          if (micStream) micStream.getTracks().forEach(track => track.stop());
+          micStream = null;
+        }, { once: true });
+        mediaRecorder.start();
+        recordStartBtn.disabled = true;
+        recordStopBtn.disabled = false;
+        recordStatus.textContent = `Gravando sua versão de: ${selectedVoiceClip.character}. Fale naturalmente e clique em “Parar gravação” quando terminar.`;
+      } catch (error) {
+        recordStatus.textContent = error && error.name === 'NotAllowedError'
+          ? 'O acesso ao microfone foi negado. Verifique a permissão do navegador e tente novamente.'
+          : 'Não foi possível iniciar o microfone. Confira se ele está conectado e tente novamente.';
+        if (micStream) micStream.getTracks().forEach(track => track.stop());
+        micStream = null;
+      }
+    });
+
+    recordStopBtn.addEventListener('click', () => {
+      if (mediaRecorder && mediaRecorder.state === 'recording') {
+        mediaRecorder.stop();
+        recordStopBtn.disabled = true;
+        recordStartBtn.disabled = false;
+      }
+    });
+
+    recordClearBtn.addEventListener('click', () => {
+      clearRecording();
+      recordStatus.textContent = 'Gravação apagada deste navegador.';
+    });
+
+    window.addEventListener('beforeunload', () => {
+      if (micStream) micStream.getTracks().forEach(track => track.stop());
+      if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+    });
+
+    const practiceIntentions = [
+      'Mistério: fale como se soubesse de algo que ninguém mais sabe.',
+      'Coragem: transmita firmeza sem precisar aumentar o volume.',
+      'Bom humor: experimente leveza e ritmo descontraído.',
+      'Desconfiança: use pausas e uma intenção mais contida.',
+      'Surpresa: deixe a reação aparecer no tempo da fala.'
+    ];
+    document.getElementById('practiceEmotionBtn').addEventListener('click', () => {
+      const pick = practiceIntentions[Math.floor(Math.random() * practiceIntentions.length)];
+      document.getElementById('practiceEmotion').textContent = pick;
+    });
+
+    // API oficial do YouTube: permite silenciar/restaurar o áudio dos embeds.
+    window.onYouTubeIframeAPIReady = function () {
+      document.querySelectorAll('.youtube-frame iframe').forEach((iframe, index) => {
+        youtubePlayers[index] = new YT.Player(iframe.id, {
+          events: {
+            onReady: event => {
+              if (dubModes[index]) event.target.mute();
+            }
+          }
+        });
+      });
+    };
+
+    const youtubeApi = document.createElement('script');
+    youtubeApi.src = 'https://www.youtube.com/iframe_api';
+    youtubeApi.async = true;
+    document.head.appendChild(youtubeApi);
+
+    // ================= SORTEADOR DE EMOÇÕES =================
+    const emotions = [
+      'Alegria: sorria com a voz, sem acelerar demais.',
+      'Medo: deixe a respiração e as pausas mostrarem a tensão.',
+      'Desconfiança: use uma intenção contida e observe cada palavra.',
+      'Tristeza: experimente uma fala mais delicada, sem forçar a garganta.',
+      'Surpresa: mostre a descoberta no ritmo e na intenção.'
+    ];
+    document.getElementById('phraseBtn').addEventListener('click', () => {
+      const choice = emotions[Math.floor(Math.random() * emotions.length)];
+      document.getElementById('emotion').textContent = choice;
+    });
+
+    // ================= CHECKLIST DE PROGRESSO =================
+    const tasks = [...document.querySelectorAll('.task')];
+    function updateProgress() {
+      const done = tasks.filter(task => task.checked).length;
+      document.getElementById('progressBar').style.width = `${(done / tasks.length) * 100}%`;
+      document.getElementById('progressText').textContent = `${done} de ${tasks.length} etapas concluídas`;
+    }
+    tasks.forEach(task => task.addEventListener('change', updateProgress));
+
+    // Restaurar a sessão somente depois de inicializar todos os recursos.
+    // Antes, showHomePage() podia chamar stopAllScenes()/stopMicrophone()
+    // antes de youtubePlayers e micStream existirem, interrompendo o script.
+    const savedUser = localStorage.getItem('dubbing_user');
+    if (savedUser) {
+      enterSite(savedUser);
+    }
+  </script>
+</body>
+</html>
+
+```
