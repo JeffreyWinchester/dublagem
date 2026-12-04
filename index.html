@@ -1682,7 +1682,7 @@
         <h2>Grave sua versão</h2>
         <p id="selectedVoiceLine">Primeiro, escolha um trecho acima para dublar.</p>
         <div class="mic-controls" style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
-          <button type="button" class="btn primary" id="recordStartBtn" disabled>🎙️ Começar gravação</button>
+          <button type="button" class="btn primary" id="recordStartBtn">🎙️ Começar gravação</button>
           <button type="button" class="btn secondary" id="recordStopBtn" disabled>■ Parar gravação</button>
           <button type="button" class="btn secondary" id="recordClearBtn" disabled>Apagar gravação</button>
         </div>
@@ -2047,6 +2047,7 @@
       }
       try {
         clearRecording();
+        recordStatus.textContent = 'Aguardando permissão do microfone… Clique em "Permitir" no navegador, se aparecer.';
         micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
         const mimeType = MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? 'audio/webm;codecs=opus' : '';
         mediaRecorder = new MediaRecorder(micStream, mimeType ? { mimeType } : undefined);
@@ -2069,11 +2070,18 @@
         mediaRecorder.start();
         recordStartBtn.disabled = true;
         recordStopBtn.disabled = false;
-        recordStatus.textContent = `Gravando sua versão de: ${selectedVoiceClip.character}. Fale naturalmente e clique em “Parar gravação” quando terminar.`;
+        const referencia = selectedVoiceClip ? `de: ${selectedVoiceClip.character}` : 'livre';
+        recordStatus.textContent = `Gravando sua versão ${referencia}. Fale naturalmente e clique em “Parar gravação” quando terminar.`;
       } catch (error) {
-        recordStatus.textContent = error && error.name === 'NotAllowedError'
-          ? 'O acesso ao microfone foi negado. Verifique a permissão do navegador e tente novamente.'
-          : 'Não foi possível iniciar o microfone. Confira se ele está conectado e tente novamente.';
+        console.error('Erro ao iniciar gravação:', error);
+        const mensagens = {
+          NotAllowedError: 'O acesso ao microfone foi negado. Clique no ícone de cadeado na barra de endereço, permita o microfone e tente novamente.',
+          SecurityError: 'O navegador bloqueou o microfone neste endereço. Abra o site por HTTPS ou localhost.',
+          NotFoundError: 'Nenhum microfone foi encontrado. Conecte um microfone e tente novamente.',
+          NotReadableError: 'O microfone está sendo usado por outro programa. Feche-o e tente novamente.'
+        };
+        recordStatus.textContent = (error && mensagens[error.name])
+          || 'Não foi possível iniciar a gravação. Atualize a página e tente novamente.';
         if (micStream) micStream.getTracks().forEach(track => track.stop());
         micStream = null;
       }
