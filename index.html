@@ -810,7 +810,6 @@
       align-items: center;
       justify-content: center;
       gap: 18px;
-      my-auto: 0;
       z-index: 2;
     }
 
@@ -1132,7 +1131,7 @@
     .voice-clip-card .btn { width:100%; justify-content:center; }
     .voice-clip-card.selected { border-color:var(--purple); box-shadow:0 0 0 2px rgba(167,139,250,.15); }
     @media (max-width:760px) { .voice-filters,.voice-clip-grid { grid-template-columns:1fr; } }
-\n  </style>
+  </style>
 </head>
 <body>
 
@@ -1220,7 +1219,7 @@
         <nav id="menu" aria-label="Navegação principal">
           <a href="#sobre" data-page="home">Sobre</a>
           <a href="#comecar" data-page="home">Como começar</a>
-          <a href="#teatro" data-page="home">Teatro</a>
+          <a href="#sobre-teatro" id="navTheatreLink" data-page="theatre">Sobre o teatro</a>
           <a href="#treino" data-page="home">Treine sua voz</a>
           <a href="#estudio" id="navStudioLink" data-page="studio" style="color: var(--gold);">🎬 Conheça a Dublagem</a>
           <a href="#praticar" id="navPracticeLink" data-page="practice">🎤 Treino com personagens</a>
@@ -1289,32 +1288,6 @@
         </ol>
       </section>
 
-      <!-- TEATRO -->
-      <section id="teatro">
-        <div class="section-header">
-          <div class="section-kicker">A base da atuação</div>
-          <h2>Por que estudar teatro?</h2>
-          <p class="intro">O teatro é uma excelente escola para quem quer interpretar personagens — inclusive em frente a um microfone.</p>
-        </div>
-
-        <div class="grid-4">
-          <div class="card"><div class="icon">🎭</div><h3>Expressão</h3><p>Reconhecer e transmitir emoções com verdade.</p></div>
-          <div class="card"><div class="icon">🧠</div><h3>Improviso</h3><p>Reagir, escutar e criar no momento presente.</p></div>
-          <div class="card"><div class="icon">🗣️</div><h3>Voz e corpo</h3><p>Desenvolver presença, articulação e consciência corporal.</p></div>
-          <div class="card"><div class="icon">🤝</div><h3>Trabalho em grupo</h3><p>Contracenar, colaborar e receber direção.</p></div>
-        </div>
-
-        <div class="card">
-          <h3>O que procurar em uma escola de teatro?</h3>
-          <ul>
-            <li>Improvisação e jogos teatrais.</li>
-            <li>Interpretação de texto e criação de personagem.</li>
-            <li>Expressão corporal e vocal.</li>
-            <li>Apresentações práticas e orientação individual.</li>
-          </ul>
-        </div>
-      </section>
-
       <!-- TREINO -->
       <section id="treino">
         <div class="section-header">
@@ -1342,6 +1315,32 @@
             <button type="button" class="btn primary" id="phraseBtn" style="margin-top: 8px;">Sortear uma emoção</button>
             <p id="emotion" aria-live="polite" style="font-weight:800;color:var(--gold);margin:14px 0 0">Toque para receber um desafio.</p>
           </div>
+        </div>
+      </section>
+
+      <!-- TEATRO (seção antiga da página inicial, mantida) -->
+      <section id="teatro">
+        <div class="section-header">
+          <div class="section-kicker">A base da atuação</div>
+          <h2>Por que estudar teatro?</h2>
+          <p class="intro">O teatro é uma excelente escola para quem quer interpretar personagens — inclusive em frente a um microfone.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card"><div class="icon">🎭</div><h3>Expressão</h3><p>Reconhecer e transmitir emoções com verdade.</p></div>
+          <div class="card"><div class="icon">🧠</div><h3>Improviso</h3><p>Reagir, escutar e criar no momento presente.</p></div>
+          <div class="card"><div class="icon">🗣️</div><h3>Voz e corpo</h3><p>Desenvolver presença, articulação e consciência corporal.</p></div>
+          <div class="card"><div class="icon">🤝</div><h3>Trabalho em grupo</h3><p>Contracenar, colaborar e receber direção.</p></div>
+        </div>
+
+        <div class="card">
+          <h3>O que procurar em uma escola de teatro?</h3>
+          <ul>
+            <li>Improvisação e jogos teatrais.</li>
+            <li>Interpretação de texto e criação de personagem.</li>
+            <li>Expressão corporal e vocal.</li>
+            <li>Apresentações práticas e orientação individual.</li>
+          </ul>
         </div>
       </section>
 
@@ -1485,21 +1484,22 @@
 
         <article class="video-card">
           <div class="youtube-frame">
+            <!-- VÍDEO SUBSTITUÍDO: troque COLE_O_ID_AQUI pelo ID do vídeo do Guilherme Briggs (11 caracteres depois de "v=" na URL do YouTube) -->
             <iframe id="yt-player-2"
-              src="https://www.youtube-nocookie.com/embed/gAv89fX6Obk?enablejsapi=1&rel=0"
-              title="Alexandre Moreno e seus personagens — Dubla Mídia Brasil"
+              src="https://www.youtube-nocookie.com/embed/COLE_O_ID_AQUI?enablejsapi=1&rel=0"
+              title="Guilherme Briggs — o universo da dublagem"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen></iframe>
           </div>
           <div class="video-body">
-            <div class="video-meta"><span>🎙 Alexandre Moreno</span><span>Dubla Mídia Brasil</span></div>
-            <h3>Alexandre Moreno e seus personagens</h3>
-            <p class="video-description">Compilação de personagens associados ao trabalho de Alexandre Moreno. Compare as intenções e as características interpretativas apresentadas no vídeo.</p>
+            <div class="video-meta"><span>🎙 Guilherme Briggs</span><span>YouTube</span></div>
+            <h3>Guilherme Briggs e o universo da dublagem</h3>
+            <p class="video-description">Vídeo do dublador Guilherme Briggs sobre a dublagem. Observe como ele fala sobre interpretação e voz.</p>
             <div class="video-controls">
               <button type="button" class="btn primary btn-sm dub-toggle" data-player="2">🎤 Ativar modo dublar (silenciar)</button>
-              <a class="btn secondary btn-sm" href="https://www.youtube.com/watch?v=gAv89fX6Obk" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
+              <a class="btn secondary btn-sm" href="https://www.youtube.com/watch?v=COLE_O_ID_AQUI" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
             </div>
           </div>
         </article>
@@ -1537,6 +1537,102 @@
           <p style="margin:0;">Volte para a página principal para acompanhar sua lista de tarefas e dicas de formação.</p>
         </div>
         <button type="button" class="btn primary" id="backHomeBottomBtn">← Voltar para o guia completo</button>
+      </div>
+    </main>
+
+    <!-- ================= PÁGINA: SOBRE O TEATRO ================= -->
+    <main class="container hidden" id="theatreView">
+      <div class="studio-top-bar">
+        <div>
+          <div class="eyebrow">Sobre o teatro • História, origem e curiosidades</div>
+          <h1 style="margin: 8px 0 10px;">Entre no mundo do <span>teatro.</span></h1>
+          <p class="intro" style="max-width: 720px;">Conheça de onde vem a arte que deu origem à interpretação, como ela chegou ao Brasil e por que é uma das melhores escolas para quem quer atuar, inclusive na dublagem.</p>
+        </div>
+        <button type="button" class="btn secondary" id="backHomeTheatreBtn">← Voltar ao guia</button>
+      </div>
+
+      <section>
+        <div class="section-header">
+          <div class="section-kicker">Origem</div>
+          <h2>Onde e quando o teatro surgiu?</h2>
+          <p class="intro">O teatro ocidental nasceu há mais de 2.500 anos, em cidades gregas, como parte de festas religiosas.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="icon">🏛️</div>
+            <h3>Grécia Antiga, por volta do século VI a.C.</h3>
+            <p>Em Atenas, as encenações faziam parte de celebrações públicas. Ali surgiram os dois gêneros que ainda existem: a tragédia e a comédia.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🍇</div>
+            <h3>As festas de Dionísio</h3>
+            <p>Dionísio era o deus do vinho e da festa. As peças eram apresentadas em sua homenagem, em grandes anfiteatros ao ar livre, como o Teatro de Dionísio, aos pés da Acrópole.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <div class="section-kicker">Linha do tempo</div>
+          <h2>A história do teatro</h2>
+          <p class="intro">Da praça grega aos palcos brasileiros de hoje, cada época mudou a forma de atuar.</p>
+        </div>
+        <ol class="steps">
+          <li><span class="number">1</span><div><strong>Grécia Antiga</strong><p>Tragédia e comédia ganham forma. Téspis é tradicionalmente lembrado como o primeiro ator, por se separar do coro e dialogar com ele.</p></div></li>
+          <li><span class="number">2</span><div><strong>Idade Média</strong><p>O teatro vira religioso: mistérios e moralidades são encenados em igrejas e praças para ensinar histórias bíblicas.</p></div></li>
+          <li><span class="number">3</span><div><strong>Renascimento</strong><p>Na Inglaterra, Shakespeare escreve para o Globe Theatre, em Londres, que abriu em 1599. O teatro profissional se consolida.</p></div></li>
+          <li><span class="number">4</span><div><strong>Séculos XIX e XX</strong><p>Surgem o realismo e os métodos de interpretação. Stanislavski, na Rússia, enfatiza a verdade emocional do ator; Brecht, na Alemanha, propõe um teatro que faz o público refletir.</p></div></li>
+          <li><span class="number">5</span><div><strong>Brasil</strong><p>No século XVI, o padre José de Anchieta usou o teatro na catequese. Depois vieram as companhias itinerantes e grupos como o Teatro Oficina e o Teatro de Arena, em São Paulo.</p></div></li>
+          <li><span class="number">6</span><div><strong>Hoje</strong><p>Convivem o teatro clássico, o musical, o teatro de rua e as performances. A presença ao vivo, com a plateia, continua sendo o centro da arte.</p></div></li>
+        </ol>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <div class="section-kicker">Curiosidades</div>
+          <h2>Você sabia?</h2>
+        </div>
+        <div class="grid-4">
+          <div class="card"><div class="icon">📖</div><h3>Origem da palavra</h3><p>"Teatro" vem do grego théatron, algo como "lugar de onde se vê".</p></div>
+          <div class="card"><div class="icon">🎭</div><h3>Máscaras gregas</h3><p>Os atores usavam máscaras que identificavam o personagem e, segundo muitos estudiosos, ajudavam a projetar a voz.</p></div>
+          <div class="card"><div class="icon">👑</div><h3>Mulheres no palco</h3><p>Na Inglaterra de Shakespeare, os papéis femininos eram feitos por homens e meninos. Mulheres só puderam atuar a partir de 1660.</p></div>
+          <div class="card"><div class="icon">🍀</div><h3>"Quebre uma perna!"</h3><p>É uma forma tradicional de desejar boa sorte aos atores antes da estreia. A origem exata da expressão é incerta.</p></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <div class="section-kicker">Primeiros passos</div>
+          <h2>Como entrar no mundo do teatro?</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Comece pelo que está perto</h3>
+            <ul>
+              <li>Assista a peças e observe como os atores ocupam o espaço.</li>
+              <li>Leia textos teatrais em voz alta, sozinho ou com amigos.</li>
+              <li>Procure grupos amadores e oficinas da sua cidade.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Desenvolva as bases</h3>
+            <ul>
+              <li>Improvisação e jogos teatrais.</li>
+              <li>Interpretação de texto e criação de personagem.</li>
+              <li>Expressão corporal, voz e escuta do parceiro de cena.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tip">Dica: antes de pagar por qualquer curso ou oficina, confirme a instituição, os professores, a carga horária e o conteúdo programático diretamente com a escola.</div>
+      </section>
+
+      <div class="card" style="margin-top:28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;">
+        <div>
+          <div class="section-kicker">Continue evoluindo</div>
+          <h3 style="margin:4px 0;">Pronto para voltar ao guia?</h3>
+          <p style="margin:0;">Retome o checklist e os exercícios de voz.</p>
+        </div>
+        <button type="button" class="btn primary" id="backHomeTheatreBottomBtn">← Voltar para o guia completo</button>
       </div>
     </main>
 
@@ -1621,17 +1717,21 @@
     const guestBtn = document.getElementById('guestBtn');
     const logoutBtn = document.getElementById('logoutBtn');
 
-    // ================= NAVEGAÇÃO ENTRE PÁGINAS (GUIA <-> ESTÚDIO) =================
+    // ================= NAVEGAÇÃO ENTRE PÁGINAS =================
     const homeView = document.getElementById('homeView');
     const studioView = document.getElementById('studioView');
     const practiceView = document.getElementById('practiceView');
+    const theatreView = document.getElementById('theatreView');
     const startStudioBtn = document.getElementById('startStudioBtn');
     const startPracticeBtn = document.getElementById('startPracticeBtn');
     const navStudioLink = document.getElementById('navStudioLink');
     const navPracticeLink = document.getElementById('navPracticeLink');
+    const navTheatreLink = document.getElementById('navTheatreLink');
     const backHomeBtn = document.getElementById('backHomeBtn');
     const backHomeBottomBtn = document.getElementById('backHomeBottomBtn');
     const practiceBackHomeBtn = document.getElementById('practiceBackHomeBtn');
+    const backHomeTheatreBtn = document.getElementById('backHomeTheatreBtn');
+    const backHomeTheatreBottomBtn = document.getElementById('backHomeTheatreBottomBtn');
     const brandHomeLink = document.getElementById('brandHomeLink');
 
     // Menu Mobile
@@ -1655,9 +1755,11 @@
       stopMicrophone();
       homeView.classList.add('hidden');
       practiceView.classList.add('hidden');
+      theatreView.classList.add('hidden');
       studioView.classList.remove('hidden');
       navStudioLink.classList.add('active-link');
       navPracticeLink.classList.remove('active-link');
+      navTheatreLink.classList.remove('active-link');
       closeMobileMenu();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -1667,9 +1769,25 @@
       stopMicrophone();
       homeView.classList.add('hidden');
       studioView.classList.add('hidden');
+      theatreView.classList.add('hidden');
       practiceView.classList.remove('hidden');
       navStudioLink.classList.remove('active-link');
       navPracticeLink.classList.add('active-link');
+      navTheatreLink.classList.remove('active-link');
+      closeMobileMenu();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showTheatrePage() {
+      stopAllScenes();
+      stopMicrophone();
+      homeView.classList.add('hidden');
+      studioView.classList.add('hidden');
+      practiceView.classList.add('hidden');
+      theatreView.classList.remove('hidden');
+      navStudioLink.classList.remove('active-link');
+      navPracticeLink.classList.remove('active-link');
+      navTheatreLink.classList.add('active-link');
       closeMobileMenu();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -1679,9 +1797,11 @@
       stopMicrophone();
       studioView.classList.add('hidden');
       practiceView.classList.add('hidden');
+      theatreView.classList.add('hidden');
       homeView.classList.remove('hidden');
       navStudioLink.classList.remove('active-link');
       navPracticeLink.classList.remove('active-link');
+      navTheatreLink.classList.remove('active-link');
       closeMobileMenu();
 
       if (targetHash) {
@@ -1700,13 +1820,19 @@
       e.preventDefault();
       showPracticePage();
     });
-    practiceBackHomeBtn.addEventListener('click', () => showHomePage('#inicio'));
     navStudioLink.addEventListener('click', (e) => {
       e.preventDefault();
       showStudioPage();
     });
+    navTheatreLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      showTheatrePage();
+    });
+    practiceBackHomeBtn.addEventListener('click', () => showHomePage('#inicio'));
     backHomeBtn.addEventListener('click', () => showHomePage('#inicio'));
     backHomeBottomBtn.addEventListener('click', () => showHomePage('#inicio'));
+    backHomeTheatreBtn.addEventListener('click', () => showHomePage('#inicio'));
+    backHomeTheatreBottomBtn.addEventListener('click', () => showHomePage('#inicio'));
     brandHomeLink.addEventListener('click', (e) => {
       e.preventDefault();
       showHomePage('#inicio');
@@ -1725,6 +1851,25 @@
       loginScreen.classList.add('hidden');
       mainSite.classList.remove('hidden');
       showHomePage('#inicio');
+    }
+
+    // Salvar/ler o usuário é opcional. Se o navegador bloquear o armazenamento,
+    // o login continua funcionando normalmente, apenas sem lembrar a sessão.
+    function saveUser(name) {
+      try {
+        if (name) localStorage.setItem('dubbing_user', name);
+        else localStorage.removeItem('dubbing_user');
+      } catch (error) {
+        console.warn('Armazenamento local indisponível neste navegador.', error);
+      }
+    }
+
+    function readSavedUser() {
+      try {
+        return localStorage.getItem('dubbing_user');
+      } catch (error) {
+        return null;
+      }
     }
 
     loginForm.addEventListener('submit', (e) => {
@@ -1746,24 +1891,19 @@
       loginError.textContent = '';
       const userLabel = nameInput || emailInput.split('@')[0];
 
-      if (remember) {
-        localStorage.setItem('dubbing_user', userLabel);
-      } else {
-        localStorage.removeItem('dubbing_user');
-      }
-
+      saveUser(remember ? userLabel : null);
       enterSite(userLabel);
     });
 
     guestBtn.addEventListener('click', () => {
-      localStorage.removeItem('dubbing_user');
+      saveUser(null);
       enterSite('Visitante');
     });
 
     logoutBtn.addEventListener('click', () => {
       stopAllScenes();
       stopMicrophone();
-      localStorage.removeItem('dubbing_user');
+      saveUser(null);
       closeMobileMenu();
       mainSite.classList.add('hidden');
       loginScreen.classList.remove('hidden');
@@ -1819,7 +1959,7 @@
 
     // ================= BIBLIOTECA LOCAL DE TRECHOS DE VOZ =================
     // Arquivos MP3 extraídos dos dois pacotes enviados pelo usuário.
-    const voiceClips = [{"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "01_Dava Jonas", "caption": "“Então tem... Ah ta escrito aqui ó: alergênicos informando... Contém leite! Então, contém leite! Então é um monster com leite!”", "src": "assets/voices/davy_01_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "02_Dava Jonas", "caption": "“E tem o que??? Aí, interessante. Aqui tem oito gramas de proteína!”", "src": "assets/voices/davy_02_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "03_Dava Jonas", "caption": "“Ó... hm... hm...”", "src": "assets/voices/davy_03_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "04_Dava Jonas", "caption": "“Olha só que louco, cara! Parece um café com leite. Você olhando daqui, né?”", "src": "assets/voices/davy_04_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "05_Dava Jonas", "caption": "“Vamo ve”", "src": "assets/voices/davy_05_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "06_Dava Jonas", "caption": "“hm... O cheiro é ótimo, tá?”", "src": "assets/voices/davy_06_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Dava Jonas", "line": "07_Dava Jonas", "caption": "“Tsc! No finalzinhuu vem um negocinhuuu”", "src": "assets/voices/davy_07_Dava_Jonas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Dono do Bar", "line": "01_Dono do Bar", "caption": "“Saideira, senhor gato.”", "src": "assets/voices/gato_01_Dono_do_Bar.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "01_Gato de Botas", "caption": "“Eu sou el Gato de Botas, não sou gato de estimação!”", "src": "assets/voices/gato_01_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "01_Morte", "caption": "“(Assobio da morte)”", "src": "assets/voices/gato_01_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Dono do Bar", "line": "02_Dono do Bar", "caption": "“(Aaah!) A mimosa fica lá nos fundos.”", "src": "assets/voices/gato_02_Dono_do_Bar.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "02_Gato de Botas", "caption": "“Aquele médico é um charlatão louco, devia só cortar cabelo.”", "src": "assets/voices/gato_02_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "02_Morte", "caption": "“Ora, Ora. Se não é o próprio Gato de Botas, em carne e osso.”", "src": "assets/voices/gato_02_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "03_Gato de Botas", "caption": "“Desce um purinho, direto da vaca!”", "src": "assets/voices/gato_03_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "03_Morte", "caption": "“Olha aí, o famoso chapéu, a pena e é claro, as botas. Meus comprimentos ao seu sapateiro.”", "src": "assets/voices/gato_03_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "04_Gato de Botas", "caption": "“Se aposentar. Você é bonitão demais pra se aposentar.”", "src": "assets/voices/gato_04_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "04_Morte", "caption": "“Aí! Eu nunca faço isso, mas... Pode me dar um autógrafo? Eu sigo você há muito tempo. Assina bem aqui!”", "src": "assets/voices/gato_04_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "05_Gato de Botas", "caption": "“Oi.”", "src": "assets/voices/gato_05_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "05_Morte", "caption": "“É. Fiquei sabendo.”", "src": "assets/voices/gato_05_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "06_Gato de Botas", "caption": "“Obrigado! É um prazer cochecê-lo também.”", "src": "assets/voices/gato_06_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "06_Morte", "caption": "“Tem sempre um que acha que vai poder me derrotar. Mas ninguém nunca escapou de mim.”", "src": "assets/voices/gato_06_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "07_Gato de Botas", "caption": "“(Risadas) El Gato de Bota ri na cara da morte. Caçador de recompensa!”", "src": "assets/voices/gato_07_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "07_Morte", "caption": "“Lento. Lerdo. Leso. (Risadas)”", "src": "assets/voices/gato_07_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "08_Gato de Botas", "caption": "“Vai ver que essa recompensa não vai ser fácil de conseguir. Isso eu garanto!”", "src": "assets/voices/gato_08_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "08_Morte", "caption": "“Não está fazendo jus a lenda. Gato!”", "src": "assets/voices/gato_08_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "09_Gato de Botas", "caption": "“Ok. Vamos acabar com isso. Enfrente-me se for capaz!”", "src": "assets/voices/gato_09_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "09_Morte", "caption": "“(Fungando) Aaah! Eu ADORO o CHEIRO de MEDO!”", "src": "assets/voices/gato_09_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "10_Gato de Botas", "caption": "“Ok. Chega de brincadeira!”", "src": "assets/voices/gato_10_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "10_Morte", "caption": "“Qual é o problema? Suas vidas estão passando diante dos seus olho? Pega a espada! Pega! Sua! Espada!”", "src": "assets/voices/gato_10_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "11_Gato de Botas", "caption": "“(Grunhidos de batalha)”", "src": "assets/voices/gato_11_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "11_Morte", "caption": "“(Assobio da Morte)”", "src": "assets/voices/gato_11_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "12_Gato de Botas", "caption": "“(Grunhidos de batalha)”", "src": "assets/voices/gato_12_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "12_Morte", "caption": "“Corre, corre, gatito!”", "src": "assets/voices/gato_12_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "13_Gato de Botas", "caption": "“(Argh!)”", "src": "assets/voices/gato_13_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "14_Gato de Botas", "caption": "“(Arf, arf, arf...)”", "src": "assets/voices/gato_14_Gato_de_Botas.mp3"}];
+    const voiceClips = [{"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "01_Davy Jones", "caption": "“Então tem... Ah ta escrito aqui ó: alergênicos informando... Contém leite! Então, contém leite! Então é um monster com leite!”", "src": "assets/voices/davy_01_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "02_Davy Jones", "caption": "“E tem o que??? Aí, interessante. Aqui tem oito gramas de proteína!”", "src": "assets/voices/davy_02_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "03_Davy Jones", "caption": "“Ó... hm... hm...”", "src": "assets/voices/davy_03_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "04_Davy Jones", "caption": "“Olha só que louco, cara! Parece um café com leite. Você olhando daqui, né?”", "src": "assets/voices/davy_04_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "05_Davy Jones", "caption": "“Vamo ve”", "src": "assets/voices/davy_05_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "06_Davy Jones", "caption": "“hm... O cheiro é ótimo, tá?”", "src": "assets/voices/davy_06_Dava_Jonas.mp3"}, {"pack": "davy", "packTitle": "Davy Jones - Monster de Café", "character": "Davy Jones", "line": "07_Davy Jones", "caption": "“Tsc! No finalzinhuu vem um negocinhuuu”", "src": "assets/voices/davy_07_Dava_Jonas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Dono do Bar", "line": "01_Dono do Bar", "caption": "“Saideira, senhor gato.”", "src": "assets/voices/gato_01_Dono_do_Bar.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "01_Gato de Botas", "caption": "“Eu sou el Gato de Botas, não sou gato de estimação!”", "src": "assets/voices/gato_01_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "01_Morte", "caption": "“(Assobio da morte)”", "src": "assets/voices/gato_01_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Dono do Bar", "line": "02_Dono do Bar", "caption": "“(Aaah!) A mimosa fica lá nos fundos.”", "src": "assets/voices/gato_02_Dono_do_Bar.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "02_Gato de Botas", "caption": "“Aquele médico é um charlatão louco, devia só cortar cabelo.”", "src": "assets/voices/gato_02_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "02_Morte", "caption": "“Ora, Ora. Se não é o próprio Gato de Botas, em carne e osso.”", "src": "assets/voices/gato_02_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "03_Gato de Botas", "caption": "“Desce um purinho, direto da vaca!”", "src": "assets/voices/gato_03_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "03_Morte", "caption": "“Olha aí, o famoso chapéu, a pena e é claro, as botas. Meus comprimentos ao seu sapateiro.”", "src": "assets/voices/gato_03_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "04_Gato de Botas", "caption": "“Se aposentar. Você é bonitão demais pra se aposentar.”", "src": "assets/voices/gato_04_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "04_Morte", "caption": "“Aí! Eu nunca faço isso, mas... Pode me dar um autógrafo? Eu sigo você há muito tempo. Assina bem aqui!”", "src": "assets/voices/gato_04_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "05_Gato de Botas", "caption": "“Oi.”", "src": "assets/voices/gato_05_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "05_Morte", "caption": "“É. Fiquei sabendo.”", "src": "assets/voices/gato_05_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "06_Gato de Botas", "caption": "“Obrigado! É um prazer cochecê-lo também.”", "src": "assets/voices/gato_06_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "06_Morte", "caption": "“Tem sempre um que acha que vai poder me derrotar. Mas ninguém nunca escapou de mim.”", "src": "assets/voices/gato_06_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "07_Gato de Botas", "caption": "“(Risadas) El Gato de Bota ri na cara da morte. Caçador de recompensa!”", "src": "assets/voices/gato_07_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "07_Morte", "caption": "“Lento. Lerdo. Leso. (Risadas)”", "src": "assets/voices/gato_07_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "08_Gato de Botas", "caption": "“Vai ver que essa recompensa não vai ser fácil de conseguir. Isso eu garanto!”", "src": "assets/voices/gato_08_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "08_Morte", "caption": "“Não está fazendo jus a lenda. Gato!”", "src": "assets/voices/gato_08_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "09_Gato de Botas", "caption": "“Ok. Vamos acabar com isso. Enfrente-me se for capaz!”", "src": "assets/voices/gato_09_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "09_Morte", "caption": "“(Fungando) Aaah! Eu ADORO o CHEIRO de MEDO!”", "src": "assets/voices/gato_09_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "10_Gato de Botas", "caption": "“Ok. Chega de brincadeira!”", "src": "assets/voices/gato_10_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "10_Morte", "caption": "“Qual é o problema? Suas vidas estão passando diante dos seus olho? Pega a espada! Pega! Sua! Espada!”", "src": "assets/voices/gato_10_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "11_Gato de Botas", "caption": "“(Grunhidos de batalha)”", "src": "assets/voices/gato_11_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "11_Morte", "caption": "“(Assobio da Morte)”", "src": "assets/voices/gato_11_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "12_Gato de Botas", "caption": "“(Grunhidos de batalha)”", "src": "assets/voices/gato_12_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Morte", "line": "12_Morte", "caption": "“Corre, corre, gatito!”", "src": "assets/voices/gato_12_Morte.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "13_Gato de Botas", "caption": "“(Argh!)”", "src": "assets/voices/gato_13_Gato_de_Botas.mp3"}, {"pack": "gato", "packTitle": "Gato de Botas 2 - Cena do Bar", "character": "Gato de Botas", "line": "14_Gato de Botas", "caption": "“(Arf, arf, arf...)”", "src": "assets/voices/gato_14_Gato_de_Botas.mp3"}];
     const voicePackSelect = document.getElementById('voicePackSelect');
     const voiceCharacterSelect = document.getElementById('voiceCharacterSelect');
     const voiceClipGrid = document.getElementById('voiceClipGrid');
@@ -2010,14 +2150,10 @@
     tasks.forEach(task => task.addEventListener('change', updateProgress));
 
     // Restaurar a sessão somente depois de inicializar todos os recursos.
-    // Antes, showHomePage() podia chamar stopAllScenes()/stopMicrophone()
-    // antes de youtubePlayers e micStream existirem, interrompendo o script.
-    const savedUser = localStorage.getItem('dubbing_user');
+    const savedUser = readSavedUser();
     if (savedUser) {
       enterSite(savedUser);
     }
   </script>
 </body>
 </html>
-
-```
